@@ -216,3 +216,14 @@ pre{margin:0;background:#0A0C12;border:1px solid var(--line);border-radius:10px;
 .example .fine{font-size:14px;color:var(--muted)}
 @media (max-width:640px){.example{padding:22px 20px}}
 [hidden]{display:none !important}
+
+/* track record */
+.hero .proof-link{margin:18px 0 0;font-size:15px}
+.ledger .lead-r{font-size:19px;color:var(--soft);margin:22px 0 0;max-width:760px}
+.ledger .verdict span{display:block;margin-top:4px}
+.ledger .tbl td:first-child{white-space:nowrap}
+.ledger .tbl td:nth-child(2){min-width:160px;color:var(--text);font-weight:500}
+.ledger .tbl td:nth-child(3){min-width:300px}
+.ledger .tbl td:last-child{min-width:190px}
+.ledger .tbl .stages{flex-direction:column;align-items:flex-start;gap:6px}
+.ledger .tbl a{white-space:nowrap}

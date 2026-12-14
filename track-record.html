@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track record · every finding, with proof · Makabeez</title>
+<meta name="description" content="Every issue I've found in live protocols, contests and agent infrastructure, with a public link and its status: found, fix written, accepted upstream, or in production.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://makabeez.com/track-record">
+<meta property="og:url" content="https://makabeez.com/track-record">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Track record: every finding, with proof">
+<meta property="og:description" content="Production incident fixed in KeeperHub v3.5.0, 4 PRs merged upstream, a bounty fixed the same day. Every line links to public proof.">
+<meta property="og:image" content="https://makabeez.com/api/og">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@GeiserJoe2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Makabeez home">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="2" width="24" height="24" rx="4" fill="none" stroke="#E8ECF4" stroke-width="2"/><path d="M7 19 L12 12 L16 16 L21 8" fill="none" stroke="#FFB020" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <b>Makabeez</b><span>break-test reviews</span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="/#cases">Case files</a>
+      <a href="/sample-report">Sample report</a>
+      <a href="/#pricing">Pricing</a>
+      <a class="btn btn-amber" href="/#contact">Get a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main class="report ledger">
+
+  <p class="eyebrow">Track record</p>
+  <h1>Every finding, with a link you can check</h1>
+  <p class="lead-r">Most security pages show logos. This one shows receipts. Each line below is a problem I found in a live protocol, contest or piece of agent infrastructure, with a public link and how far it got: found, fix written, accepted upstream, or in production.</p>
+
+  <div class="verdict" aria-label="Summary">
+    <div><b style="color:var(--crit)">1</b><span>production incident, fixed in 3 days</span></div>
+    <div><b style="color:var(--amber)">4</b><span>pull requests merged upstream</span></div>
+    <div><b style="color:var(--info)">1</b><span>bounty approved, fixed the same day</span></div>
+    <div><b style="color:var(--med)">2</b><span>public credits from the teams</span></div>
+  </div>
+
+  <h2>The ledger</h2>
+  <p>Newest first. None of these teams were clients: I found these while building on their products or competing in their programs. That's the same work you'd get before your launch, privately.</p>
+
+  <div class="tbl-box">
+    <table class="tbl">
+      <thead><tr><th scope="col">When</th><th scope="col">Target</th><th scope="col">What I found</th><th scope="col">Status</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="n">Nov 2026</td>
+          <td>Barkeep bounty contract (Gno.land)</td>
+          <td>4 findings in <code>bounty/v0</code>, with a runnable proof of concept. <a href="https://github.com/ElTanque81/barkeep/issues/1">Issue #1 →</a></td>
+          <td><p class="stages"><span class="done">Bounty approved</span><span class="done">Fixed in v1 same day</span></p></td>
+        </tr>
+        <tr>
+          <td class="n">Nov 2026</td>
+          <td>Flop Labs devnet miner</td>
+          <td>Worker stopped settling sessions. Reported on X; the CTO answered with the fix. Then 5 operator issues with data, written up for the team. <a href="https://github.com/Makabeez/flop-pc-miner/blob/main/FEEDBACK.md">FEEDBACK.md →</a></td>
+          <td><p class="stages"><span class="done">Fix from the CTO</span><span class="done">Published</span></p></td>
+        </tr>
+        <tr>
+          <td class="n">Sep 2026</td>
+          <td>KeeperHub execution layer</td>
+          <td>Sponsored writes reported <code>failed</code> after they had landed on Base mainnet, so an agent trusting the status pays twice. Proved both transfers to the wei from allowance arithmetic. <a href="https://github.com/KeeperHub/keeperhub/issues/2374">Issue #2374 →</a></td>
+          <td><p class="stages"><span class="done">Handled as an incident</span><span class="done">In production (v3.5.0)</span></p></td>
+        </tr>
+        <tr>
+          <td class="n">Sep 2026</td>
+          <td>Steve Agent Arena (OOBE Protocol)</td>
+          <td>Mainnet audit of the trading agent and its arena, published as a thread. <a href="https://x.com/GeiserJoe2/status/2104687738553532477">Thread →</a></td>
+          <td><p class="stages"><span class="done">Credited in the team's changelog</span></p></td>
+        </tr>
+        <tr>
+          <td class="n">Sep 2026</td>
+          <td>Flop Labs close-1 trading contest</td>
+          <td>A fee waiver let one owner trade free through a second key: 772 of the 772 fills behind the top 25 used it. The live board ranked everyone at a price that pays nothing. <a href="/sample-report">Full report →</a></td>
+          <td><p class="stages"><span class="done">Fix written and tested</span><span class="no">Repo archived first</span></p></td>
+        </tr>
+        <tr>
+          <td class="n">Aug 2026</td>
+          <td>KeeperHub CLI</td>
+          <td>Every <code>kh wallet</code> subcommand failed because <code>npx</code> couldn't find the binary. <a href="https://github.com/KeeperHub/cli/pull/89">PR #89 →</a></td>
+          <td><p class="stages"><span class="done">Merged</span><span class="done">Released (v0.14.1)</span></p></td>
+        </tr>
+        <tr>
+          <td class="n">Aug 2026</td>
+          <td>KeeperHub CLI</td>
+          <td><code>kh wallet balance</code> crashed on a numeric <code>chainId</code>. Fix, then a follow-up so <code>--json</code> output matches the rest of the CLI. <a href="https://github.com/KeeperHub/cli/pull/87">PR #87</a> · <a href="https://github.com/KeeperHub/cli/pull/101">PR #101 →</a></td>
+          <td><p class="stages"><span class="done">Both merged</span><span class="done">Released (v0.14.1, v0.15.0)</span></p></td>
+        </tr>
+        <tr>
+          <td class="n">Aug 2026</td>
+          <td>KeeperHub onboarding</td>
+          <td>Linux install, device-code login, token lifetime and a checksum-verified installer, fixed in the docs, plus a 12-item public teardown of the onboarding. <a href="https://github.com/KeeperHub/cli/pull/88">PR #88</a> · <a href="https://github.com/Makabeez/carrydesk/blob/main/onboarding-teardown.md">Teardown →</a></td>
+          <td><p class="stages"><span class="done">Merged</span><span class="done">Published</span></p></td>
+        </tr>
+        <tr>
+          <td class="n">Aug 2026</td>
+          <td>Gensyn Delphi SDK</td>
+          <td>3 mismatches between the docs and the chain. Two fail silently (no settlements found, open positions valued at zero); the third breaks market decoding. <a href="https://github.com/Makabeez/delphi-arena">delphi-arena →</a></td>
+          <td><p class="stages"><span class="done">Published</span><span class="done">Shared with Gensyn</span></p></td>
+        </tr>
+        <tr>
+          <td class="n">Jul 2026</td>
+          <td>Solana lending governance</td>
+          <td>Resolved the real upgrade authority of Kamino, MarginFi, Drift and Solend on-chain. One ran on a single key with no timelock. <a href="https://github.com/Makabeez/sentinel-defi">Sentinel →</a></td>
+          <td><p class="stages"><span class="done">Mapped on-chain</span><span class="done">Monitor live</span></p></td>
+        </tr>
+        <tr>
+          <td class="n">2026</td>
+          <td>Technocore credence room</td>
+          <td>15 keys posted near-identical vouches across unrelated tasks: 527 vouches, a third of the room. <a href="https://github.com/Makabeez/credence-score">credence-score →</a></td>
+          <td><p class="stages"><span class="done">Scorer published</span></p></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note"><strong>What's not here.</strong> Findings still under a platform's disclosure rules, and anything found for a client. Those stay private unless the owner agrees otherwise.</div>
+
+  <div class="contact" style="margin-top:56px">
+    <h2>Launching soon?</h2>
+    <p>Send me the rules, docs or repo. Within 24 hours you get what I'd test first and a fixed price. If I find nothing serious, the report says so.</p>
+    <div class="row">
+      <a class="btn btn-amber" href="/#contact">Request a quote</a>
+      <a class="btn btn-ghost" href="https://t.me/makabeez">Telegram @makabeez</a>
+      <a class="btn btn-ghost" href="mailto:hello@makabeez.com?subject=Break-test%20review">hello@makabeez.com</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Makabeez · break-test reviews · Geneva</span>
+    <span><a href="/">Home</a> · <a href="/sample-report">Sample report</a> · <a href="https://github.com/Makabeez">GitHub</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

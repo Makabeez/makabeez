@@ -3,6 +3,7 @@
 Service site for adversarial reviews of points programs, trading contests, airdrops and agent payment rails.
 
 - `index.html` — landing page
+- `track-record.html` — every public finding, with a proof link and its status (`/track-record`)
 - `sample-report.html` — sample Teardown report (Flop Labs close-1)
 - `styles.css` — shared styles
 - `api/og.js` — social preview image, generated on Vercel (`/api/og`)
